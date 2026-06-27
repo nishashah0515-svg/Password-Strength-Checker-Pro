@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker Pro</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1><i class="fa-solid fa-shield-halved"></i> Password Strength Checker</h1>
+
+    <p>Create a secure password and protect your online accounts.</p>
+
+    <div class="password-box">
+
+        <input type="password"
+        id="password"
+        placeholder="Enter Password">
+
+        <button id="showBtn">
+            <i class="fa-solid fa-eye"></i>
+        </button>
+
+    </div>
+
+    <!-- Strength Bar -->
+    <div class="strength-container">
+        <div id="strengthBar"></div>
+    </div>
+
+    <h3 id="strengthText">Password Strength</h3>
+
+    <!-- Checklist -->
+    <div class="rules">
+
+        <p id="rule1">❌ Minimum 8 Characters</p>
+        <p id="rule2">❌ One Uppercase Letter</p>
+        <p id="rule3">❌ One Lowercase Letter</p>
+        <p id="rule4">❌ One Number</p>
+        <p id="rule5">❌ One Special Character</p>
+
+    </div>
+
+    <!-- Generator -->
+    <button id="generateBtn">
+        🔑 Generate Strong Password
+    </button>
+
+    <!-- Copy -->
+    <button id="copyBtn">
+        📋 Copy Password
+    </button>
+    <button id="resetBtn">🔄 Reset</button>
+
+    <!-- Security Tips -->
+    <div class="tips">
+
+        <h2>Cybersecurity Tips</h2>
+
+        <ul>
+            <li>Use unique passwords for every account.</li>
+            <li>Enable Two-Factor Authentication (2FA).</li>
+            <li>Never share your password.</li>
+            <li>Update passwords regularly.</li>
+        </ul>
+
+    </div>
+
+    <!-- FAQ -->
+    <div class="faq">
+
+        <h2>FAQ</h2>
+
+        <h4>Why is a strong password important?</h4>
+        <p>A strong password protects your accounts from hackers.</p>
+
+        <h4>What is 2FA?</h4>
+        <p>Two-Factor Authentication adds an extra layer of security.</p>
+
+    </div>
+
+    <footer>
+        <p>Cybersecurity Internship Project 2026</p>
+        <p>Made by <b>Nisha Shah</b></p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
